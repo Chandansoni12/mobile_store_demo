@@ -1,0 +1,359 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amacho 3D Store — All Brands (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3c83271241be704a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#111111',
+        'hero-surface': '#F5F5F4',
+        'on-hero-surface': '#111111',
+        'hero-surface-elevated': '#FFFFFF',
+        'on-hero-muted': '#52525B',
+        'whatsapp': '#15803D',
+        'on-whatsapp': '#FFFFFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#111111',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#18181B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#52525B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F4F4F5',
+        'light-on-secondary-container': '#18181B',
+        'light-tertiary': '#27272A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E4E4E7',
+        'light-on-tertiary-container': '#18181B',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#111111',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E4E4E7',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAFAFA',
+        'light-surface-container': '#F5F5F4',
+        'light-surface-container-high': '#E7E5E4',
+        'light-surface-container-highest': '#D6D3D1',
+        'light-on-surface': '#111111',
+        'light-surface-variant': '#F5F5F4',
+        'light-on-surface-variant': '#52525B',
+        'light-outline': '#71717A',
+        'light-outline-variant': '#E4E4E7',
+        'light-inverse-surface': '#111111',
+        'light-inverse-on-surface': '#FAFAFA',
+        'light-inverse-primary': '#FAFAFA',
+        'dark-primary': '#FFB599',
+        'dark-on-primary': '#5A1C00',
+        'dark-primary-container': '#A33900',
+        'dark-on-primary-container': '#FFEDE7',
+        'dark-secondary': '#FFB599',
+        'dark-on-secondary': '#5A1C00',
+        'dark-secondary-container': '#7C3313',
+        'dark-on-secondary-container': '#FFDBCE',
+        'dark-tertiary': '#A4C9FF',
+        'dark-on-tertiary': '#00315D',
+        'dark-tertiary-container': '#004883',
+        'dark-on-tertiary-container': '#D4E3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#1E293B',
+        'dark-surface-dim': '#0F172A',
+        'dark-surface-bright': '#334155',
+        'dark-surface-container-lowest': '#0F172A',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#273549',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#475569',
+        'dark-inverse-surface': '#F8FAFC',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#A33900',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Alatsi"', 'sans-serif'],
+        'headline': ['"Alatsi"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alatsi&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .stage-3d { perspective: 1100px; }
+    .card-3d { transform-style: preserve-3d; transition: transform 250ms cubic-bezier(0.2, 0, 0, 1); }
+    .layer-3d-front { transform: translateZ(26px); }
+    .layer-3d-mid { transform: translateZ(14px); }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body">
+  <div class="min-h-screen flex flex-col pb-24">
+
+    <!-- Sticky Deal Strip -->
+    <a href="https://wa.me/919876543210?text=Hi%20Amacho%20Mobiles%20Jagdalpur%2C%20I%20want%20to%20unlock%20today%27s%20%E2%82%B92%2C000%203D%20Store%20deal." target="_blank" rel="noopener" class="sticky top-0 z-40 w-full bg-light-primary text-light-on-primary px-gutter-md py-2 flex items-center justify-between gap-gutter-sm">
+      <span data-design-text-token="label-md" class="font-label text-label-md">Flat ₹2,000 Off Today • Jagdalpur</span>
+      <span data-design-text-token="mono-md" class="font-mono text-mono-md bg-light-on-primary text-light-primary px-2 py-0.5 rounded-full tabular-nums">04:32:10</span>
+    </a>
+
+    <!-- Compact Mobile Header -->
+    <header class="bg-light-surface border-b border-light-outline-variant px-gutter-md py-3 flex items-center justify-between gap-gutter-sm">
+      <a href="../storefront-v3-mobile/StorefrontV3Mobile.html" class="flex items-center gap-2">
+        <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">view_in_ar</span>
+        </span>
+        <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">AMACHO 3D STORE</span>
+      </a>
+      <a href="tel:+919876543210" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">
+        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">call</span>
+        <span data-design-text-token="label-md">Call</span>
+      </a>
+    </header>
+
+    <!-- Brand Page Switcher Rail -->
+    <nav aria-label="Brand stores" class="bg-light-surface-container-low border-b border-light-outline-variant px-gutter-md py-2.5 flex items-center gap-gutter-sm overflow-x-auto">
+      <a href="../store-hub-mobile/StoreHubMobile.html" class="shrink-0 px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">All Brands</a>
+      <a href="../brand-apple-mobile/BrandAppleMobile.html" class="shrink-0 px-3.5 py-1.5 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-label text-label-md">Apple</a>
+      <a href="../brand-samsung-mobile/BrandSamsungMobile.html" class="shrink-0 px-3.5 py-1.5 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-label text-label-md">Samsung</a>
+      <a href="../brand-oneplus-mobile/BrandOnePlusMobile.html" class="shrink-0 px-3.5 py-1.5 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-label text-label-md">OnePlus</a>
+      <a href="../brand-pixel-mobile/BrandPixelMobile.html" class="shrink-0 px-3.5 py-1.5 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-label text-label-md">Pixel</a>
+    </nav>
+
+    <main class="px-gutter-md pt-gutter-md flex flex-col gap-gutter-xl">
+
+      <!-- Interactive 3D Hero Stage -->
+      <section class="bg-light-primary text-light-on-primary rounded-xl p-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="px-2.5 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">3D Showroom • 4 Brands</span>
+          <span data-design-text-token="label-sm" class="px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">32-Pt Checked</span>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <h1 data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-light-on-primary text-balance">
+            Explore Every Brand in 3D.
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-surface-dim text-pretty">
+            Rotate our flagship lineup in 3D and jump straight into each brand&#39;s dedicated Jagdalpur showroom.
+          </p>
+        </div>
+
+        <!-- 3D Perspective Stage -->
+        <div class="stage-3d py-2">
+          <div id="hub-3d-card" class="card-3d relative rounded-xl bg-light-primary-container border border-light-tertiary p-gutter-sm flex flex-col gap-gutter-sm" style="transform: rotateX(6deg) rotateY(-8deg);">
+            <div class="relative rounded-lg overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHPFYh_NqRhzcTblXqiPOZRwa9dewXmxlI-6MTH44o0sdTNGxLnqAgATzaFT41_sRIm7LhI2XGzTUWTsECcB1W3m546zDXm57kK6mfjv8Hp9LMLg7qA4XRtD6b8NMbnfd9H6uxxlY26ZGWZIZqRakTFpGIsiao8wjTzBOkkrUllB8Jt7bDQK_bWjeaPaPYI7eVewnU2Sq0k0jIar7VeBhHg-J-oAPRwePrYLe997N-yF84c3Az31K7GjbG-g62" alt="3D lineup of flagship smartphones" class="w-full h-48 object-cover" data-stitch-original-src="417e46ddbf720654===../../images/store_3d_hero_lineup.jpg">
+              <div class="layer-3d-front absolute top-2 left-2 px-2.5 py-1 rounded-full bg-light-surface text-light-on-surface font-label text-label-sm shadow-md">
+                3D Depth View
+              </div>
+              <div class="layer-3d-front absolute bottom-2 right-2 px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm shadow-md">
+                6-Mo Warranty
+              </div>
+            </div>
+            <!-- 3D Angle Controls -->
+            <div class="grid grid-cols-3 gap-gutter-xs">
+              <button type="button" onclick="setHubAngle(&#39;iso&#39;)" class="py-1.5 rounded bg-light-surface text-light-on-surface font-label text-label-sm">3D Iso</button>
+              <button type="button" onclick="setHubAngle(&#39;front&#39;)" class="py-1.5 rounded bg-light-tertiary text-light-on-tertiary font-label text-label-sm">Front</button>
+              <button type="button" onclick="setHubAngle(&#39;tilt&#39;)" class="py-1.5 rounded bg-light-tertiary text-light-on-tertiary font-label text-label-sm">Side Tilt</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 Dedicated Brand Showrooms -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-baseline justify-between">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Shop by Brand Showroom</h2>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">16 Ready</span>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-md">
+          <!-- Brand 1: Apple -->
+          <a href="../brand-apple-mobile/BrandAppleMobile.html" data-component-id="card-elevated" data-component-type="card" data-component-variant="interactive" class="bg-light-surface border border-light-outline-variant rounded-xl p-gutter-md shadow-sm flex items-center gap-gutter-md transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_kYj9-UsclJWazeUjZtfxOHBMsVKZ54QS0qbYnl85A9hBLln-cTWgxDOWI6SNnsKFFQ1UDs5iQqpW86zFSZ0TNuIkkj49M9pwTLwsNjdLx1CzxdbR0Z1psxNZIxMT7149rTcJ2ZbYmYANE5eS4lIwaMzNeQAE2e6m005ijzC6lMjhO3AmU5C6I036mkrANe0eWxpKPL2oS4lEQE4povFjOvUF8qZFJ0YnjoEe6Yc88W5f__drON2_Tg" alt="Apple iPhone 3D showcase" class="w-24 h-20 object-cover rounded-lg shrink-0 bg-light-surface-container" data-stitch-original-src="6401b2a397b1c194===../../images/brand_apple_3d.jpg">
+            <div class="flex flex-col gap-1 flex-1">
+              <div class="flex items-center justify-between gap-2">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Apple Store</h3>
+                <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">4 Models</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">iPhone 15 Pro, 14 Pro, 13 &amp; 12 • From ₹31,999</p>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface inline-flex items-center gap-1">
+                <span>Enter Apple 3D Store</span>
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+          </a>
+
+          <!-- Brand 2: Samsung -->
+          <a href="../brand-samsung-mobile/BrandSamsungMobile.html" data-component-id="card-elevated" data-component-type="card" data-component-variant="interactive" class="bg-light-surface border border-light-outline-variant rounded-xl p-gutter-md shadow-sm flex items-center gap-gutter-md transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB7Z0R11rqaA6EgLjgrOalabwk0H5dJJDd8NdK3RATvNe4LyY-3nhH2puvkNdpKKj3FfE6FMzEfobMsYZTFknUmQZoP1ybjJcri1d0im4s6SAUkodlpR-s7tfKuw92l79TfmwvIH_qSpWsyBKKIa34us4r6vc1xi-u0DEfTHIACFxG57trTa69ExbkhpjA7PcuoKOz3mZkaK-qczF_UXWb-3gf2My2PC0Jskyn6BrgOTKDY8uoalgNcmnEA" alt="Samsung Galaxy 3D showcase" class="w-24 h-20 object-cover rounded-lg shrink-0 bg-light-surface-container" data-stitch-original-src="95d9aac01be9714b===../../images/brand_samsung_3d.jpg">
+            <div class="flex flex-col gap-1 flex-1">
+              <div class="flex items-center justify-between gap-2">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Samsung Store</h3>
+                <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">4 Models</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">S23 Ultra, S24, Z Flip 5 &amp; A54 • From ₹21,999</p>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface inline-flex items-center gap-1">
+                <span>Enter Samsung 3D Store</span>
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+          </a>
+
+          <!-- Brand 3: OnePlus -->
+          <a href="../brand-oneplus-mobile/BrandOnePlusMobile.html" data-component-id="card-elevated" data-component-type="card" data-component-variant="interactive" class="bg-light-surface border border-light-outline-variant rounded-xl p-gutter-md shadow-sm flex items-center gap-gutter-md transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCnu2t8SLMxmHVcwwlDGXuvWcb2cm41MkF3ITQqqQ_Ef8QGeZliNzu_k6awd3iymtG6XE3gacQDV10VN5uQ9prhpdb4tNm3_YUUbPdSLDiDnA7vAgU2pYIgljXBPy07JkuosZtoDlnMcw_tSq2djI-QzTPMTIdlQERCTza2YAx7vHNENwPyXOaJgpCPWb6iBPkn6iOyO38T1N8GZmns56vmEDRZ4sZyM4YSlFL4rKPvIzhR3aCRNp7HWXuo" alt="OnePlus 3D showcase" class="w-24 h-20 object-cover rounded-lg shrink-0 bg-light-surface-container" data-stitch-original-src="7184090d970fb89a===../../images/brand_oneplus_3d.jpg">
+            <div class="flex flex-col gap-1 flex-1">
+              <div class="flex items-center justify-between gap-2">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">OnePlus Store</h3>
+                <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-full bg-light-surface-container text-light-on-surface font-label text-label-sm">4 Models</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">OnePlus 12, 11 5G, 12R &amp; Nord • From ₹17,499</p>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface inline-flex items-center gap-1">
+                <span>Enter OnePlus 3D Store</span>
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+          </a>
+
+          <!-- Brand 4: Google Pixel -->
+          <a href="../brand-pixel-mobile/BrandPixelMobile.html" data-component-id="card-elevated" data-component-type="card" data-component-variant="interactive" class="bg-light-surface border border-light-outline-variant rounded-xl p-gutter-md shadow-sm flex items-center gap-gutter-md transition-transform duration-state-change ease-state-change hover:-translate-y-0.5">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhscQMfqht5ofVMlO_RBjzSxGM4oxYLkz1ofTBe_Be3iEwGIh2E7xfDKwPHVHC8IwNcwgHfQQBLroln0mrr8oITL7Kga-TEtvBPMa_eo6VW0c9QCShm_P3LugQelPPCJWgnC6nrgN_Dck5Q4vpNcs7qG0_oTeNrVqJVXELBnLHV_w3TjMMjegh5lypKSzPDMIBa4EDqKxxrRviSFFyG8aZSGpZ-hBMeG7Li-SkkKzK0Pu-5zeXSJDY" alt="Google Pixel 3D showcase" class="w-24 h-20 object-cover rounded-lg shrink-0 bg-light-surface-container" data-stitch-original-src="e1c4ca2dbd0e078a===../../images/brand_pixel_3d.jpg">
+            <div class="flex flex-col gap-1 flex-1">
+              <div class="flex items-center justify-between gap-2">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Google Pixel Store</h3>
+                <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-full bg-light-surface-container text-light-on-surface font-label text-label-sm">4 Models</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Pixel 8 Pro, 7 Pro, 7a &amp; 6a • From ₹19,999</p>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface inline-flex items-center gap-1">
+                <span>Enter Pixel 3D Store</span>
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Store Assurance Strip -->
+      <section class="bg-light-surface-container rounded-xl p-gutter-md flex flex-col gap-gutter-sm">
+        <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Gol Bazar Store Guarantee</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          Inspect any phone in person at Main Road, Gol Bazar, Jagdalpur. GST invoice, IMEI check, and instant exchange included.
+        </p>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <a href="../sell-exchange-mobile/SellExchangeMobile.html" class="py-2.5 px-3 rounded-lg bg-light-primary text-light-on-primary font-label text-label-md text-center">Exchange Phone</a>
+          <a href="https://wa.me/919876543210?text=Hi%20Amacho%20Mobiles%20Jagdalpur%2C%20I%20want%20to%20visit%20your%20store." target="_blank" rel="noopener" class="py-2.5 px-3 rounded-lg bg-whatsapp text-on-whatsapp font-label text-label-md text-center">WhatsApp Store</a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Floating Pill Bottom Nav -->
+    <nav aria-label="Primary" class="fixed bottom-4 inset-x-4 z-40 bg-light-primary text-light-on-primary rounded-full px-4 py-2.5 shadow-lg flex items-center justify-around">
+      <a href="../storefront-v3-mobile/StorefrontV3Mobile.html" class="flex items-center gap-1 text-light-surface-dim font-label text-label-md">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">home</span>
+        <span>Home</span>
+      </a>
+      <a href="../store-hub-mobile/StoreHubMobile.html" class="flex items-center gap-1 text-light-on-primary font-label text-label-md">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">view_in_ar</span>
+        <span>3D Store</span>
+      </a>
+      <a href="../sell-exchange-mobile/SellExchangeMobile.html" class="flex items-center gap-1 text-light-surface-dim font-label text-label-md">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">swap_horiz</span>
+        <span>Sell</span>
+      </a>
+      <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="flex items-center gap-1 px-3 py-1 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-md">
+        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">chat</span>
+        <span>Chat</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    function setHubAngle(mode) {
+      const card = document.getElementById('hub-3d-card');
+      if (!card) return;
+      if (mode === 'iso') card.style.transform = 'rotateX(6deg) rotateY(-8deg)';
+      if (mode === 'front') card.style.transform = 'rotateX(0deg) rotateY(0deg)';
+      if (mode === 'tilt') card.style.transform = 'rotateX(-4deg) rotateY(10deg)';
+    }
+  </script>
+
+
+</body></html>

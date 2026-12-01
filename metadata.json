@@ -1,0 +1,6 @@
+{
+  "name": "Amacho Mobiles — Jagdalpur",
+  "description": "Jagdalpur's #1 Certified Used Phone Store & 3D Showroom — 32-point checked smartphones with 6-month warranty at Gol Bazar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
